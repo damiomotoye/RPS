@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Rock, Paper, Scissors game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+<body>
+    <center>
+    <h2>Let's play Rock, Paper, Scissors!</h2>
+    <main>
+    <div id="instruction">
+    <details class="rules-container">
+       <summary> Rules to the game </summary>
+       <p>You will be playing against the computer.</p>
+        <p>You can choose between Rock, Paper, and Scissors.</p>
+        <p>The first one to three points wins.</p>
+        
+        <p>Here are the rules to getting a point in the game:</p>
+        <ul>
+          <li>Rock beats Scissors</li>
+          <li>Scissors beats Paper</li>
+          <li>Paper beats Rock</li>
+        </ul>
+        <p>
+          If the player and computer choose the same option (Ex. Paper and
+          Paper), then no one gets the point.
+        </p>
+    </details>
+    </div>
+    <br>
+    <div class="score">
+        <strong>Player score:<span id="youScore"> 0 </span></strong>
+         <strong>Computer score:<span id="aiScore"> 0 </span></strong>
+    </div>
+    <div>
+    <section class="options-container">
+        <h3>Choose an option:</h3>
+        <div class="gameBtn">
+            <button type="button" id="rockBtn">Rock</button>
+            <button type="button" id="paperBtn">Paper</button>
+            <button type="button" id="scissorBtn">Scissors</button>
+        </div>
+    </section>
+    </div>
+
+    <div class="results-container">
+        <p id="results-msg"></p>
+        <p id="winner-msg"></p>
+        <button id="reset-game-btn">Play again?</button>
+    </div>
+    </center>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+ 

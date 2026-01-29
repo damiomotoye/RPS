@@ -1,0 +1,77 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+#rockBtn {
+    color: black;
+    background-color: gold;
+    width: 100px;
+}
+
+#rockBtn:hover {
+  background-image: linear-gradient(#ffcc4c, #f89808);
+}
+
+#paperBtn {
+    color: black;
+    background-color: gold;
+    width: 100px;
+}
+
+#paperBtn:hover {
+  background-image: linear-gradient(#ffcc4c, #f89808);
+}
+
+#scissorBtn {
+    color: black;
+    background-color: gold;
+    width: 100px;
+}
+
+#scissorBtn:hover {
+  background-image: linear-gradient(#ffcc4c, #f89808);
+}
+
+.gameBtn {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+#instruction {
+    background-color: white;
+    border-style: solid;
+    border-color: #f1be32;
+    border-width: 5px;
+    border-radius: 15px;
+    color: black;
+}
+
+.score {
+    display: flex;
+    justify-content: space-around;
+}
+
+.rules-container {
+  padding: 10px 0;
+  margin: auto;
+}
+
+.rules-container ul {
+  list-style-type: none;
+}
+
+.results-container {
+    font-size: 1.3rem;
+    margin: 15px 0;
+}
+
+#winner-msg {
+  margin-top: 25px;
+}
+
+#reset-game-btn {
+  display: none;
+  margin: 20px auto;
+}
